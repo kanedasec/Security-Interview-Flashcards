@@ -10,7 +10,7 @@ Offline-first Android flashcards app for security interview prep.
 ## What This Project Is
 
 This project combines:
-- a local dataset-building workflow that mines security interview question repositories,
+- a local dataset mined from security interview question repositories,
 - an Android app (Kotlin + Jetpack Compose + Room) for browsing and review,
 - scoring and review modes for interview practice.
 
